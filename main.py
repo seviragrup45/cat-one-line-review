@@ -9,7 +9,7 @@ randomness, the same text on every run.
 import os
 
 ENTRY = (
-    "Two stars: he works all day to afford food he never eats with me, "
+    "Two stars: my human works all day to buy food he never eats with me, "
     "then cries into my fur about a woman who never once opened a tin."
 )
 
